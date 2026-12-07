@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Footwear Replenishment Example | Darsenne</title>
+  <meta name="description" content="Balancing UK 8 sneaker inventory between Store A and Store B using planner-reviewed transfer recommendations.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://darsenne.co.in/work/footwear-replenishment">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Darsenne">
+  <meta property="og:title" content="Footwear Replenishment Example | Darsenne">
+  <meta property="og:description" content="Balancing UK 8 sneaker inventory between Store A and Store B using planner-reviewed transfer recommendations.">
+  <meta property="og:url" content="https://darsenne.co.in/work/footwear-replenishment">
+  <meta property="og:image" content="https://darsenne.co.in/assets/images/hero-stockroom-1280.jpg">
+  <meta property="og:image:alt" content="Darsenne retail and consumer goods data analytics consulting">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Footwear Replenishment Example | Darsenne">
+  <meta name="twitter:description" content="Balancing UK 8 sneaker inventory between Store A and Store B using planner-reviewed transfer recommendations.">
+  <meta name="twitter:image" content="https://darsenne.co.in/assets/images/hero-stockroom-1280.jpg">
+
+  <link rel="icon" href="../../assets/images/favicon.svg?v=1796452903" type="image/svg+xml">
+  <link rel="icon" href="../../assets/images/favicon.png?v=1796452918" type="image/png" sizes="192x192">
+  <link rel="apple-touch-icon" href="../../assets/images/apple-touch-icon.png?v=1796452918">
+
+  <link rel="preload" href="../../assets/fonts/geist-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../assets/css/styles.css?v=1796455987">
+
+            <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://darsenne.co.in/"},{"@type":"ListItem","position":2,"name":"Work","item":"https://darsenne.co.in/work"},{"@type":"ListItem","position":3,"name":"Footwear store transfer and size-level replenishment","item":"https://darsenne.co.in/"}]}</script>
+      </head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="wordmark" href="../../index.html" aria-label="Darsenne home">
+        <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+          <rect width="64" height="64" rx="14" fill="#122929"/>
+          <path d="M18 16h15c10.5 0 17 6.2 17 16s-6.5 16-17 16H18V16zm8 7.5v17h6.8c5.8 0 9.4-3.2 9.4-8.5s-3.6-8.5-9.4-8.5H26z" fill="#F8F7F2"/>
+          <circle cx="48" cy="16" r="5" fill="#C9F36A"/>
+        </svg>
+        <span>Darsenne</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary">
+        <ul class="desktop-nav__list">
+                                                                                      <li class="desktop-nav__item" data-dropdown-item>
+                <button
+                  type="button"
+                  class="desktop-nav__trigger"
+                  data-dropdown-trigger
+                  aria-expanded="false"
+                  aria-controls="nav-menu-0"
+                                  >
+                  <span>Services</span>
+                  <svg class="desktop-nav__chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <ul class="desktop-nav__menu" id="nav-menu-0">
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../services/index.html" >
+                        <span class="desktop-nav__sublabel">All Services</span>
+                                                  <span class="desktop-nav__subdesc">From source feeds to weekly planning decisions.</span>
+                                              </a>
+                    </li>
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../services/data-engineering/index.html" >
+                        <span class="desktop-nav__sublabel">Data Engineering</span>
+                                                  <span class="desktop-nav__subdesc">Connect sales, stock, orders, and product IDs.</span>
+                                              </a>
+                    </li>
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../services/reporting-bi/index.html" >
+                        <span class="desktop-nav__sublabel">Reporting &amp; BI</span>
+                                                  <span class="desktop-nav__subdesc">Weekly scorecards with reconciled totals.</span>
+                                              </a>
+                    </li>
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../services/inventory-planning/index.html" >
+                        <span class="desktop-nav__sublabel">Inventory Planning</span>
+                                                  <span class="desktop-nav__subdesc">Store transfers and reorder recommendations.</span>
+                                              </a>
+                    </li>
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../services/managed-analytics/index.html" >
+                        <span class="desktop-nav__sublabel">Managed Analytics</span>
+                                                  <span class="desktop-nav__subdesc">Monitoring, issue resolution, and reviews.</span>
+                                              </a>
+                    </li>
+                                  </ul>
+              </li>
+                                                                                                  <li class="desktop-nav__item" data-dropdown-item>
+                <button
+                  type="button"
+                  class="desktop-nav__trigger"
+                  data-dropdown-trigger
+                  aria-expanded="false"
+                  aria-controls="nav-menu-1"
+                                  >
+                  <span>Industries</span>
+                  <svg class="desktop-nav__chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <ul class="desktop-nav__menu" id="nav-menu-1">
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../industries/index.html" >
+                        <span class="desktop-nav__sublabel">Industries Overview</span>
+                                                  <span class="desktop-nav__subdesc">Compare retail and consumer goods priorities.</span>
+                                              </a>
+                    </li>
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../industries/retail/index.html" >
+                        <span class="desktop-nav__sublabel">Retail</span>
+                                                  <span class="desktop-nav__subdesc">Store stockouts, size curves, and transfers.</span>
+                                              </a>
+                    </li>
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../industries/consumer-goods/index.html" >
+                        <span class="desktop-nav__sublabel">Consumer Goods</span>
+                                                  <span class="desktop-nav__subdesc">Distributor files, primary vs. secondary sales.</span>
+                                              </a>
+                    </li>
+                                  </ul>
+              </li>
+                                                                                    <li class="desktop-nav__item">
+                <a class="desktop-nav__link" href="../../work/index.html" aria-current="page">
+                  Work                </a>
+              </li>
+                                                                                    <li class="desktop-nav__item">
+                <a class="desktop-nav__link" href="../../insights/index.html" >
+                  Insights                </a>
+              </li>
+                                                                                                  <li class="desktop-nav__item" data-dropdown-item>
+                <button
+                  type="button"
+                  class="desktop-nav__trigger"
+                  data-dropdown-trigger
+                  aria-expanded="false"
+                  aria-controls="nav-menu-4"
+                                  >
+                  <span>About</span>
+                  <svg class="desktop-nav__chevron" width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                    <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </button>
+                <ul class="desktop-nav__menu" id="nav-menu-4">
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../about/index.html" >
+                        <span class="desktop-nav__sublabel">About Darsenne</span>
+                                                  <span class="desktop-nav__subdesc">How consultants, engineers, and planners collaborate.</span>
+                                              </a>
+                    </li>
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../how-we-work/index.html" >
+                        <span class="desktop-nav__sublabel">How We Work</span>
+                                                  <span class="desktop-nav__subdesc">Diagnostic, pilot, and handover or support.</span>
+                                              </a>
+                    </li>
+                                      <li>
+                      <a class="desktop-nav__sublink" href="../../data-handling/index.html" >
+                        <span class="desktop-nav__sublabel">Data Handling</span>
+                                                  <span class="desktop-nav__subdesc">Scope, access controls, processing, and handover.</span>
+                                              </a>
+                    </li>
+                                  </ul>
+              </li>
+                                                                                    <li class="desktop-nav__item">
+                <a class="desktop-nav__link" href="../../careers/index.html" >
+                  Careers                </a>
+              </li>
+                              </ul>
+      </nav>
+
+      <div class="cta-row">
+        <a class="btn btn--primary btn--sm header-cta" href="../../contact/index.html">Discuss a project</a>
+        <button
+          type="button"
+          class="mobile-toggle"
+          data-mobile-toggle
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span>Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <details class="mobile-nojs-nav">
+      <summary>Navigation</summary>
+      <ul>
+        <li><a href="../../index.html">Home</a></li>
+        <li><a href="../../services/index.html">Services</a></li>
+        <li><a href="../../industries/index.html">Industries</a></li>
+        <li><a href="../../work/index.html">Work</a></li>
+        <li><a href="../../insights/index.html">Insights</a></li>
+        <li><a href="../../about/index.html">About</a></li>
+        <li><a href="../../how-we-work/index.html">How We Work</a></li>
+        <li><a href="../../data-handling/index.html">Data Handling</a></li>
+        <li><a href="../../careers/index.html">Careers</a></li>
+        <li><a href="../../contact/index.html">Discuss a project</a></li>
+      </ul>
+    </details>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer" role="dialog" aria-modal="true" aria-label="Site navigation" hidden>
+    <div class="mobile-drawer__backdrop" data-mobile-backdrop></div>
+    <div class="mobile-drawer__panel">
+      <div class="mobile-drawer__top">
+        <a class="wordmark" href="../../index.html" aria-label="Darsenne home">
+          <span>Darsenne</span>
+        </a>
+        <button type="button" class="mobile-drawer__close" data-mobile-close aria-label="Close navigation menu">&times;</button>
+      </div>
+
+      <nav class="mobile-drawer__nav" aria-label="Mobile navigation">
+                  <div>
+                          <div class="mobile-drawer__group-title">Services</div>
+              <ul class="mobile-drawer__links">
+                                  <li>
+                    <a href="../../services/index.html" >
+                      All Services                    </a>
+                  </li>
+                                  <li>
+                    <a href="../../services/data-engineering/index.html" >
+                      Data Engineering                    </a>
+                  </li>
+                                  <li>
+                    <a href="../../services/reporting-bi/index.html" >
+                      Reporting &amp; BI                    </a>
+                  </li>
+                                  <li>
+                    <a href="../../services/inventory-planning/index.html" >
+                      Inventory Planning                    </a>
+                  </li>
+                                  <li>
+                    <a href="../../services/managed-analytics/index.html" >
+                      Managed Analytics                    </a>
+                  </li>
+                              </ul>
+                      </div>
+                  <div>
+                          <div class="mobile-drawer__group-title">Industries</div>
+              <ul class="mobile-drawer__links">
+                                  <li>
+                    <a href="../../industries/index.html" >
+                      Industries Overview                    </a>
+                  </li>
+                                  <li>
+                    <a href="../../industries/retail/index.html" >
+                      Retail                    </a>
+                  </li>
+                                  <li>
+                    <a href="../../industries/consumer-goods/index.html" >
+                      Consumer Goods                    </a>
+                  </li>
+                              </ul>
+                      </div>
+                  <div>
+                          <ul class="mobile-drawer__links">
+                <li>
+                  <a href="../../work/index.html" aria-current="page">
+                    Work                  </a>
+                </li>
+              </ul>
+                      </div>
+                  <div>
+                          <ul class="mobile-drawer__links">
+                <li>
+                  <a href="../../insights/index.html" >
+                    Insights                  </a>
+                </li>
+              </ul>
+                      </div>
+                  <div>
+                          <div class="mobile-drawer__group-title">About</div>
+              <ul class="mobile-drawer__links">
+                                  <li>
+                    <a href="../../about/index.html" >
+                      About Darsenne                    </a>
+                  </li>
+                                  <li>
+                    <a href="../../how-we-work/index.html" >
+                      How We Work                    </a>
+                  </li>
+                                  <li>
+                    <a href="../../data-handling/index.html" >
+                      Data Handling                    </a>
+                  </li>
+                              </ul>
+                      </div>
+                  <div>
+                          <ul class="mobile-drawer__links">
+                <li>
+                  <a href="../../careers/index.html" >
+                    Careers                  </a>
+                </li>
+              </ul>
+                      </div>
+        
+        <div>
+          <a class="btn btn--primary" style="width:100%;" href="../../contact/index.html">Discuss a project</a>
+        </div>
+      </nav>
+    </div>
+  </div>
+
+  <main id="main-content" tabindex="-1">
+    
+<section class="page-header page-header--dark dark-band">
+  <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <ol class="breadcrumbs__list">
+          <li>
+                  <a href="../../index.html">Home</a>
+              </li>
+              <li class="breadcrumbs__sep" aria-hidden="true">/</li>
+                <li>
+                  <a href="../../work/index.html">Work</a>
+              </li>
+              <li class="breadcrumbs__sep" aria-hidden="true">/</li>
+                <li>
+                  <span aria-current="page">Footwear store transfer and size-level replenishment</span>
+              </li>
+            </ol>
+</nav>
+    <div class="page-header__inner" style="margin-top: 1rem;">
+      <div class="cta-row" style="margin-bottom: 0.9rem;">
+        <span class="badge badge--neutral">Weekly transfer proposal</span>
+        <span class="badge badge--pine">Retail</span>
+        <span class="badge badge--pine">Inventory Planning</span>
+      </div>
+      <h1>Footwear store transfer and size-level replenishment</h1>
+      <p class="lead">A single popular shoe size is close to stocking out at Store A while Store B holds nearly five weeks of cover. See how weekly transfer logic prepares a recommendation for planner approval.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid--2" style="align-items: start;">
+    <article class="card">
+      <span class="eyebrow">1. Problem</span>
+      <h2>Why the aggregate view misleads</h2>
+      <p style="color: var(--text-secondary);">At chain level, the retailer appears to hold 22 pairs of a core running shoe in UK Size 8 across these two branches—roughly two weeks of combined demand. Yet Store A is down to 2 pairs against a recent run rate of 7 pairs per week and will lose sales before the next supplier delivery arrives.</p>
+    </article>
+
+    <article class="card">
+      <span class="eyebrow">2. Inputs</span>
+      <h2>Source files and business rules used</h2>
+      <ul class="check-list">
+                  <li>Store-SKU-size closing stock on hand from nightly POS inventory snapshots</li>
+                  <li>Trailing 4-week average weekly unit sales (adjusted for any zero-stock days)</li>
+                  <li>Store reserve floor rule (minimum display + fitting buffer, e.g., 2 pairs per store or agreed weeks of cover)</li>
+                  <li>Inter-store transit lead time (2 days) and open supplier purchase order ETA (12 days)</li>
+              </ul>
+    </article>
+  </div>
+</section>
+
+<section class="section section--warm">
+  <div class="container">
+    <div class="section-header">
+      <span class="eyebrow">Worked Example</span>
+      <h2>3. Sample output for review</h2>
+      <p>Below is the exact decision table reviewed each week before store transfers or dispatches are approved.</p>
+    </div>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <caption>SKU: Urban Runner Low, Size UK 8 — Store transfer analysis</caption>
+        <thead>
+          <tr>
+                          <th scope="col">Location</th>
+                          <th scope="col">On Hand</th>
+                          <th scope="col">Recent Weekly Sales</th>
+                          <th scope="col">Weeks of Cover</th>
+                          <th scope="col">Proposed Action</th>
+                          <th scope="col">Post-Transfer Cover</th>
+                      </tr>
+        </thead>
+        <tbody>
+                      <tr>
+                              <td>Store A (High-velocity flagship)</td>
+                              <td>2 pairs</td>
+                              <td>7 pairs / wk</td>
+                              <td>0.3 weeks</td>
+                              <td>Receive +5 pairs</td>
+                              <td>7 pairs (1.0 wk until PO arrives)</td>
+                          </tr>
+                      <tr>
+                              <td>Store B (Neighborhood branch)</td>
+                              <td>20 pairs</td>
+                              <td>4 pairs / wk</td>
+                              <td>5.0 weeks</td>
+                              <td>Transfer -5 pairs</td>
+                              <td>15 pairs (3.75 wks reserve kept)</td>
+                          </tr>
+                  </tbody>
+      </table>
+    </div>
+
+          <div class="chart-card" style="margin-top: 1.5rem;" role="figure" aria-labelledby="footwear-chart-label">
+        <div class="chart-card__header">
+          <strong id="footwear-chart-label">Store A vs. Store B cover impact (5-pair transfer)</strong>
+          <span class="badge badge--neutral">Weekly transfer proposal</span>
+        </div>
+        <div class="chart-bars">
+          <div class="chart-bar-row">
+            <div class="chart-bar-row__label">
+              <span>Store A before transfer (2 pairs &divide; 7/wk)</span>
+              <span>0.3 wks</span>
+            </div>
+            <div class="chart-bar-track"><div class="chart-bar-fill chart-bar-fill--warn" style="width: 6%;"></div></div>
+          </div>
+          <div class="chart-bar-row">
+            <div class="chart-bar-row__label">
+              <span>Store A after proposed +5 transfer (7 pairs &divide; 7/wk)</span>
+              <span>1.0 wk</span>
+            </div>
+            <div class="chart-bar-track"><div class="chart-bar-fill chart-bar-fill--lime" style="width: 20%;"></div></div>
+          </div>
+          <div class="chart-bar-row">
+            <div class="chart-bar-row__label">
+              <span>Store B before transfer (20 pairs &divide; 4/wk)</span>
+              <span>5.0 wks</span>
+            </div>
+            <div class="chart-bar-track"><div class="chart-bar-fill" style="width: 100%;"></div></div>
+          </div>
+          <div class="chart-bar-row">
+            <div class="chart-bar-row__label">
+              <span>Store B after proposed -5 transfer (15 pairs &divide; 4/wk)</span>
+              <span>3.75 wks</span>
+            </div>
+            <div class="chart-bar-track"><div class="chart-bar-fill chart-bar-fill--lime" style="width: 75%;"></div></div>
+          </div>
+        </div>
+        <p class="chart-card__takeaway">
+          Takeaway: Store A extends availability through the supplier lead-time window while Store B keeps 15 pairs (3.75 weeks of reserve cover).
+        </p>
+      </div>
+      </div>
+</section>
+
+<section class="section">
+  <div class="container grid grid--2" style="align-items: start;">
+    <article class="card">
+      <span class="eyebrow">4. Human Decision</span>
+      <h2>What the planner reviews before approving</h2>
+      <ul class="check-list">
+                  <li>Verify Store A does not already have an unreceived transfer carton in transit.</li>
+                  <li>Confirm Store B retains sufficient reserve stock (15 pairs, or 3.75 weeks of cover) for upcoming weekend trade.</li>
+                  <li>Check whether transfer freight cost is justified by expected full-price margin on 5 pairs versus waiting 12 days for the vendor PO.</li>
+                  <li>Approve, adjust (for example, 4 pairs instead of 5), or hold the recommendation inside the weekly sheet.</li>
+              </ul>
+    </article>
+
+    <article class="card">
+      <span class="eyebrow">5. Evaluation</span>
+      <h2>How a pilot measures success and trade-offs</h2>
+      <div class="table-wrap" style="margin-top: 0.4rem;">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th scope="col">Measure</th>
+              <th scope="col">What is tracked during an 8–12 week pilot</th>
+            </tr>
+          </thead>
+          <tbody>
+                          <tr>
+                <td><strong>Stock availability</strong></td>
+                <td>Percentage of core SKU-size-store days with at least 1 sellable unit on hand compared to baseline or matched control stores.</td>
+              </tr>
+                          <tr>
+                <td><strong>Inventory levels</strong></td>
+                <td>Average weeks of cover and reduction in trapped slow-branch stock on participating lines.</td>
+              </tr>
+                          <tr>
+                <td><strong>Transfer cost vs. benefit</strong></td>
+                <td>Actual inter-branch freight and store packing time logged against incremental full-price units saved from stockout.</td>
+              </tr>
+                      </tbody>
+        </table>
+      </div>
+      <div class="callout callout--warn" style="margin-top: 0.75rem;">
+        <strong>Operational trade-offs:</strong> Frequent small transfers increase store handling and courier costs. Setting a minimum transfer batch size (such as 4–6 pairs across styles sharing a route) and respecting store reserve floors prevents over-transferring.      </div>
+    </article>
+  </div>
+</section>
+
+<section class="section dark-band" aria-labelledby="cta-band-heading">
+  <div class="container">
+    <div class="split-feature">
+      <div>
+        <span class="eyebrow">Next Step</span>
+        <h2 id="cta-band-heading">Interested in applying this approach?</h2>
+        <p class="lead" style="margin-top: 0.85rem;">Discuss a scoped diagnostic or pilot with Retail and Inventory Planning preselected.</p>
+      </div>
+      <div class="cta-row" style="justify-content: flex-start;">
+        <a class="btn btn--primary" href="../../contact/index.html">Explore Inventory Planning for Retail</a>
+                  <a class="btn btn--secondary-dark" href="../../work/index.html">Back to Worked Examples</a>
+              </div>
+    </div>
+  </div>
+</section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="site-footer__brand">
+          <a class="wordmark" href="../../index.html" style="color: #F8F7F2;">
+            <svg width="24" height="24" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+              <rect width="64" height="64" rx="14" fill="#1C3B3B"/>
+              <path d="M18 16h15c10.5 0 17 6.2 17 16s-6.5 16-17 16H18V16zm8 7.5v17h6.8c5.8 0 9.4-3.2 9.4-8.5s-3.6-8.5-9.4-8.5H26z" fill="#F8F7F2"/>
+              <circle cx="48" cy="16" r="5" fill="#C9F36A"/>
+            </svg>
+            <span>Darsenne</span>
+          </a>
+          <p>Data, reporting, and inventory planning for retail and consumer brands.</p>
+                      <p style="margin-top: 0.65rem; font-size: 0.85rem; color: var(--text-on-dark-muted);">
+              Prestige Central, 36 Infantry Road, Bengaluru, Karnataka 560001, India            </p>
+                  </div>
+
+        <div>
+          <div class="site-footer__heading">Services</div>
+          <ul class="site-footer__list">
+            <li><a href="../../services/index.html">All Services</a></li>
+            <li><a href="../../services/data-engineering/index.html">Data Engineering</a></li>
+            <li><a href="../../services/reporting-bi/index.html">Reporting &amp; BI</a></li>
+            <li><a href="../../services/inventory-planning/index.html">Inventory Planning</a></li>
+            <li><a href="../../services/managed-analytics/index.html">Managed Analytics</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="site-footer__heading">Industries &amp; Work</div>
+          <ul class="site-footer__list">
+            <li><a href="../../industries/index.html">Industries</a></li>
+            <li><a href="../../industries/retail/index.html">Retail</a></li>
+            <li><a href="../../industries/consumer-goods/index.html">Consumer Goods</a></li>
+            <li><a href="../../work/index.html">Worked Examples</a></li>
+            <li><a href="../../insights/index.html">Insights</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="site-footer__heading">Company &amp; Support</div>
+          <ul class="site-footer__list">
+            <li><a href="../../about/index.html">About</a></li>
+            <li><a href="../../how-we-work/index.html">How We Work</a></li>
+            <li><a href="../../data-handling/index.html">Data Handling</a></li>
+            <li><a href="../../careers/index.html">Careers</a></li>
+            <li><a href="../../competitions/retail-reporting-challenge-2026/index.html">Challenge Results</a></li>
+            <li><a href="../../contact/index.html">Contact</a></li>
+            <li><a href="../../client-support/index.html">Client Support</a></li>
+            <li><a href="../../privacy/index.html">Privacy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>&copy; 2026 Darsenne. All rights reserved.</span>
+        <span>Retail &amp; Consumer Goods Data Consulting</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../assets/js/site.js?v=1796453069" defer></script>
+</body>
+</html>
